@@ -1,47 +1,66 @@
+![Mister0ero | Cybersecurity Engineering](assets/profile-banner.svg)
+
 # MISTER0ERO
 
-**CYBERSECURITY ENGINEERING · MOROCCO**
+**Cybersecurity Engineering Student · Morocco**
 
-> Building secure systems. Investigating threats. Engineering resilience.
-
-Cybersecurity engineering student interested in understanding how systems fail, detecting malicious activity, and building practical security solutions. I enjoy learning by doing: designing labs, investigating events, testing defenses, and documenting what I discover.
+I build and document practical security projects focused on understanding systems, identifying weaknesses, and improving defensive capabilities. My work spans security operations, vulnerability management, network and web security, and applied experimentation.
 
 ---
 
-## FOCUS AREAS
+## AREAS OF FOCUS
 
 | Security Operations | Security Engineering |
 | --- | --- |
 | SOC & Blue Team | Network Security |
 | SIEM & Log Analysis | Vulnerability Management |
 | Threat Detection & Incident Response | Web Application Security |
-| Digital Forensics & Incident Response (DFIR) | Security Automation |
-| Malware Analysis | OT / ICS Security |
+| Digital Forensics & Incident Response | Security Testing & Hardening |
+| Detection Engineering | OT / ICS Security |
 
-## SELECTED WORK
+## SELECTED PROJECTS
 
-A selection of practical labs and engineering projects from my GitHub:
+### Security Operations & Vulnerability Management
 
-- **Vulnerability Audit & Remediation Toolkit**  
-  A practical approach to identifying, documenting, prioritizing, and remediating security weaknesses.
-- **SOC CyberRange Lab**  
-  A hands-on environment for security monitoring, alert investigation, and incident-response practice.
-- **Web Security Lab**  
-  Docker-based practical exercises for exploring web application security.
-- **NetPulse SpeedTest**  
-  A network-focused project exploring connectivity and performance measurement.
+- **[SOC Cyber Range](https://github.com/Mister0ero/pfa-soc-cyberrange)**  
+  Controlled lab project for security telemetry, Wazuh-based monitoring, alert investigation, and incident-response practice. The repository documents implementation status and remaining validation work.
+- **[Vulnerability Audit & Remediation Toolkit](https://github.com/Mister0ero/Vulnerability-Audit-Remediation-Toolkit)**  
+  Python toolkit that consolidates Nessus and OpenVAS/GVM CSV exports, deduplicates findings, contextualizes severity with asset criticality, and generates remediation reports.
 
-Explore the repositories below for implementation details, experiments, and documentation.
+### Network & Application Security
 
-## CURRENTLY EXPLORING
+- **[Web Security Lab](https://github.com/Mister0ero/Web-Security-Lab-Docker-based-practical-work)**  
+  Docker-based PHP/MySQL environment for studying CSRF and session-fixation vulnerabilities alongside their mitigations.
+- **[NetPulse SpeedTest](https://github.com/Mister0ero/NetPulse-SpeedTest)**  
+  Flask application for measuring network performance, with CSRF protection, request limiting, security headers, and automated tests.
+
+### Additional Engineering
+
+- **[Brain MRI Segmentation Baseline](https://github.com/Mister0ero/Tumor-brain-segmentation)**  
+  Python image-processing experiment using thresholding and morphological operations. This is a classical baseline, not a trained diagnostic model.
+
+## TECHNOLOGIES & TOOLS
+
+| Area | Tools / Technologies |
+| --- | --- |
+| Programming | Python, PHP, SQL |
+| Security monitoring | Wazuh |
+| Vulnerability assessment | Nessus Essentials, OpenVAS / GVM |
+| Lab & deployment | Docker, Docker Compose |
+| Web security | Flask, PHP, MySQL |
+| Workflow | Git, GitHub, Linux |
+
+*Listed technologies reflect tools and languages documented in the current public project repositories.*
+
+## CURRENT LEARNING
 
 - Detection engineering and SIEM use cases
 - Incident handling, investigation, and DFIR workflows
-- Vulnerability assessment and remediation
+- Vulnerability assessment, prioritisation, and remediation
 - OT / ICS cybersecurity
-- Security automation and AI-assisted analysis
+- Security automation and applied AI
 
-## CONNECT
+## CONTACT
 
 - **GitHub:** [@Mister0ero](https://github.com/Mister0ero)
 - **Location:** Morocco
