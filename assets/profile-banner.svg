@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mister0ero — Cybersecurity Engineering</title>
+  <desc id="desc">Minimal dark technical banner with a precise network-trace motif and a restrained copper accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111417"/>
+      <stop offset="1" stop-color="#1B2023"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#D8DED9" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B77A56" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#D4A27C" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <path d="M780 0V320M812 0V320" stroke="#E7E3DA" stroke-opacity=".06"/>
+  <g fill="none" stroke="url(#trace)" stroke-width="1.5">
+    <path d="M770 160H890L930 120H1040L1080 160H1280"/>
+    <path d="M850 0V62L900 112H1000L1040 72H1160"/>
+    <path d="M890 320V260L940 210H1060L1100 250H1280"/>
+    <path d="M1010 0V42L1050 82H1160L1200 42H1280"/>
+    <path d="M1120 320V280L1160 240H1240"/>
+  </g>
+  <g fill="#D0A07B">
+    <circle cx="890" cy="160" r="3"/><circle cx="1040" cy="120" r="3"/>
+    <circle cx="1080" cy="160" r="3"/><circle cx="1000" cy="112" r="3"/>
+    <circle cx="1060" cy="210" r="3"/><circle cx="1160" cy="240" r="3"/>
+  </g>
+  <g fill="none" stroke="#D0A07B" stroke-opacity=".55" stroke-width="1">
+    <circle cx="1060" cy="160" r="42"/><circle cx="1060" cy="160" r="58" stroke-opacity=".22"/>
+  </g>
+  <path d="M72 76H112" stroke="#C58C67" stroke-width="3"/>
+  <text x="72" y="142" fill="#F0EEE8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="650" letter-spacing="2">MISTER0ERO</text>
+  <text x="74" y="184" fill="#C9C9C2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" letter-spacing="4">CYBERSECURITY ENGINEERING</text>
+  <text x="74" y="232" fill="#A7AAA5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="1.8">SOC  /  DETECTION  /  NETWORK &amp; APPLICATION SECURITY</text>
+  <text x="1208" y="286" fill="#8D918D" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" text-anchor="end" letter-spacing="2">MA  ·  30° N</text>
+</svg>
