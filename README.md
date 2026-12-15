@@ -1,6 +1,6 @@
-![Cybersecurity portfolio](assets/cyber-3d.svg)
+![Cybersecurity portfolio](assets/space-3d.svg)
 
-[![Portfolio source](https://img.shields.io/badge/Portfolio-3D-21b883?style=for-the-badge)](https://github.com/Mister0ero/Mister0ero/tree/main/docs) [![ERP Audit Lab](https://img.shields.io/badge/Featured-ERP_Audit_Lab-21b883?style=for-the-badge)](https://github.com/Mister0ero/erp-audit-lab)
+[![Portfolio source](https://img.shields.io/badge/Portfolio-3D-8c7bff?style=for-the-badge)](https://mister0ero.github.io/Mister0ero/) [![ERP Audit Lab](https://img.shields.io/badge/Featured-ERP_Audit_Lab-8c7bff?style=for-the-badge)](https://github.com/Mister0ero/erp-audit-lab)
 
 **Featured:** [ERP Audit Lab](https://github.com/Mister0ero/erp-audit-lab) — academic ITGC / ITAC audit simulation, currently in planning.
 
@@ -19,6 +19,8 @@ I build and document practical security projects focused on understanding system
 ---
 
 ## AREAS OF FOCUS
+
+![Security domains](assets/space-domains.svg)
 
 | Security Operations | Security Engineering |
 | --- | --- |
