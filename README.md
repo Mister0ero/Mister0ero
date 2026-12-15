@@ -90,3 +90,10 @@ Additional project: [Webproject](https://github.com/Mister0ero/Webproject).
 ---
 
 <sub>Curiosity → Experimentation → Evidence → Improvement.</sub>
+
+
+<details><summary>Portfolio development</summary>
+
+The Astro multipage portfolio lives in [`portfolio/`](portfolio/). The previous static version remains in [`docs/`](docs/) as a fallback. Run `npm install`, `npm run dev`, or `npm run build` from `portfolio/`. CI builds and tests the site before Pages deployment. Pages source must be set to GitHub Actions.
+
+</details>
