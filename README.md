@@ -1,4 +1,14 @@
-![Mister0ero | Cybersecurity Engineering](assets/profile-banner.svg)
+![Cybersecurity portfolio](assets/cyber-3d.svg)
+
+[![Portfolio source](https://img.shields.io/badge/Portfolio-3D-21b883?style=for-the-badge)](https://github.com/Mister0ero/Mister0ero/tree/main/docs) [![ERP Audit Lab](https://img.shields.io/badge/Featured-ERP_Audit_Lab-21b883?style=for-the-badge)](https://github.com/Mister0ero/erp-audit-lab)
+
+**Featured:** [ERP Audit Lab](https://github.com/Mister0ero/erp-audit-lab) — academic ITGC / ITAC audit simulation, currently in planning.
+
+<details><summary>Explore the original profile banner</summary>
+
+![Original banner](assets/profile-banner.svg)
+
+</details>
 
 # MISTER0ERO
 
