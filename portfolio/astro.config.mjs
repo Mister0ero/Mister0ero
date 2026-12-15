@@ -1,0 +1,1 @@
+import {defineConfig} from 'astro/config'; export default defineConfig({site:'https://mister0ero.github.io',base:'/Mister0ero',trailingSlash:'always'});
