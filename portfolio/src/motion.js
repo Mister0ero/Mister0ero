@@ -3,3 +3,15 @@ if(!reduced.matches){import('three').then(T=>{const host=document.querySelector(
 Promise.all([import('gsap'),import('gsap/ScrollTrigger')]).then(([{gsap},{ScrollTrigger}])=>{gsap.registerPlugin(ScrollTrigger);const progress=document.createElement('div');progress.className='scroll-progress';progress.setAttribute('aria-hidden','true');document.body.append(progress);const ctx=gsap.context(()=>{gsap.from('.hero-copy > *',{opacity:0,y:30,stagger:.10,duration:.85,ease:'power3.out',clearProps:'all'});gsap.to('.hero-copy',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});gsap.to(progress,{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:true}});document.querySelectorAll('.section-head,#about,#contact').forEach(el=>{gsap.from(el.querySelectorAll('h2,p,a'),{y:28,opacity:0,stagger:.09,duration:.75,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:el,start:'top 85%',once:true}})});document.querySelectorAll('.case').forEach(el=>{const cover=el.querySelector('.project-cover');gsap.from(cover,{clipPath:'inset(0 0 100% 0)',duration:1.15,ease:'power4.inOut',clearProps:'clipPath',scrollTrigger:{trigger:el,start:'top 88%',once:true}});gsap.from(cover.querySelector('img'),{scale:1.12,duration:1.3,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 88%',once:true}});gsap.from(el.querySelectorAll('.case-copy > *'),{y:24,opacity:0,stagger:.09,duration:.8,clearProps:'all',scrollTrigger:{trigger:el,start:'top 85%',once:true}})});});button.addEventListener('click',()=>{if(paused){ctx.revert();progress.remove()}});reduced.addEventListener('change',()=>{if(reduced.matches){ctx.revert();progress.remove()}});}).catch(()=>{});}
 
 import Lenis from 'lenis';if(!reduced.matches){const lenis=new Lenis({duration:0.9,smoothWheel:true});let id;function tick(t){lenis.raf(t);id=requestAnimationFrame(t)}id=requestAnimationFrame(tick);button.addEventListener('click',()=>{if(paused){lenis.stop();lenis.start();lenis.options.smoothWheel=false}else{lenis.options.smoothWheel=true}});window.addEventListener('pagehide',()=>{cancelAnimationFrame(id);lenis.destroy()},{once:true});}
+// Subtle product-card depth; never intercept clicks or touch scrolling.
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ document.querySelectorAll('.collection .case').forEach(card=>{
+  card.addEventListener('pointermove',e=>{
+   if(paused||reduced.matches)return;
+   const r=card.getBoundingClientRect();
+   card.style.setProperty('--rx',((.5-(e.clientY-r.top)/r.height)*5).toFixed(2)+'deg');
+   card.style.setProperty('--ry',(((e.clientX-r.left)/r.width-.5)*5).toFixed(2)+'deg');
+  });
+  card.addEventListener('pointerleave',()=>{card.style.removeProperty('--rx');card.style.removeProperty('--ry')});
+ });
+}
