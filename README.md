@@ -32,6 +32,14 @@ I build and document practical security projects focused on understanding system
 
 ## SELECTED PROJECTS
 
+[![ERP Audit Lab](assets/projects/erp-audit-lab.svg)](https://github.com/Mister0ero/erp-audit-lab)
+[![SOC Cyberrange](assets/projects/pfa-soc-cyberrange.svg)](https://github.com/Mister0ero/pfa-soc-cyberrange)
+[![Vulnerability Audit](assets/projects/Vulnerability-Audit-Remediation-Toolkit.svg)](https://github.com/Mister0ero/Vulnerability-Audit-Remediation-Toolkit)
+[![Web Security Lab](assets/projects/Web-Security-Lab-Docker-based-practical-work.svg)](https://github.com/Mister0ero/Web-Security-Lab-Docker-based-practical-work)
+[![NetPulse](assets/projects/NetPulse-SpeedTest.svg)](https://github.com/Mister0ero/NetPulse-SpeedTest)
+[![MRI Segmentation](assets/projects/Tumor-brain-segmentation.svg)](https://github.com/Mister0ero/Tumor-brain-segmentation)
+[![Webproject](assets/projects/Webproject.svg)](https://github.com/Mister0ero/Webproject)
+
 ### Security Operations & Vulnerability Management
 
 - **[SOC Cyber Range](https://github.com/Mister0ero/pfa-soc-cyberrange)**  
@@ -53,6 +61,8 @@ I build and document practical security projects focused on understanding system
 
 ## TECHNOLOGIES & TOOLS
 
+![python](https://img.shields.io/badge/python-171329?style=for-the-badge&logo=python&logoColor=c4baff) ![php](https://img.shields.io/badge/php-171329?style=for-the-badge&logo=php&logoColor=c4baff) ![mysql](https://img.shields.io/badge/mysql-171329?style=for-the-badge&logo=mysql&logoColor=c4baff) ![docker](https://img.shields.io/badge/docker-171329?style=for-the-badge&logo=docker&logoColor=c4baff) ![linux](https://img.shields.io/badge/linux-171329?style=for-the-badge&logo=linux&logoColor=c4baff) ![git](https://img.shields.io/badge/git-171329?style=for-the-badge&logo=git&logoColor=c4baff) ![github](https://img.shields.io/badge/github-171329?style=for-the-badge&logo=github&logoColor=c4baff) ![flask](https://img.shields.io/badge/flask-171329?style=for-the-badge&logo=flask&logoColor=c4baff)
+
 | Area | Tools / Technologies |
 | --- | --- |
 | Programming | Python, PHP, SQL |
@@ -63,6 +73,14 @@ I build and document practical security projects focused on understanding system
 | Workflow | Git, GitHub, Linux |
 
 *Listed technologies reflect tools and languages documented in the current public project repositories.*
+
+## GITHUB ACTIVITY
+
+[![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMister0ero&query=%24.public_repos&label=Public%20repositories&color=8c7bff&style=for-the-badge)](https://github.com/Mister0ero?tab=repositories)
+
+[![Followers](https://img.shields.io/github/followers/Mister0ero?style=for-the-badge&color=8c7bff)](https://github.com/Mister0ero?tab=followers)
+
+[Contribution calendar](https://github.com/Mister0ero#year-list-container) · [Generated activity visuals and workflow](https://github.com/Mister0ero/Mister0ero/actions)
 
 ## CURRENT LEARNING
 
