@@ -76,6 +76,14 @@ I build and document practical security projects focused on understanding system
 
 ## GITHUB ACTIVITY
 
+<details><summary>3D contribution calendar and animated snake (available after first successful workflow run)</summary>
+
+![3D contribution calendar](assets/activity/calendar.svg)
+
+![Contribution snake](assets/activity/snake.svg)
+
+</details>
+
 [![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMister0ero&query=%24.public_repos&label=Public%20repositories&color=8c7bff&style=for-the-badge)](https://github.com/Mister0ero?tab=repositories)
 
 [![Followers](https://img.shields.io/github/followers/Mister0ero?style=for-the-badge&color=8c7bff)](https://github.com/Mister0ero?tab=followers)
