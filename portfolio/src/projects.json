@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "erp-audit-lab",
+    "title": "ERP Audit Lab",
+    "tag": "IT audit / Planning",
+    "question": "How can an auditor assess access and transaction controls in an ERP?",
+    "approach": "Planned Odoo and PostgreSQL simulation; risk-control matrix, ITGC and ITAC testing, evidence collection.",
+    "limits": "Engagement documents and scope are available; implementation and testing are not complete.",
+    "nodes": [
+      "Scope",
+      "Risk & controls",
+      "Evidence"
+    ]
+  },
+  {
+    "slug": "pfa-soc-cyberrange",
+    "title": "SOC Cyber Range",
+    "tag": "Defensive security / Lab",
+    "question": "How can security telemetry support alert investigation?",
+    "approach": "Controlled Wazuh monitoring lab, detection and incident-response practice.",
+    "limits": "Consult the repository for implementation status and remaining validation.",
+    "nodes": [
+      "Telemetry",
+      "Wazuh",
+      "Investigation"
+    ]
+  },
+  {
+    "slug": "Vulnerability-Audit-Remediation-Toolkit",
+    "title": "Vulnerability Audit Toolkit",
+    "tag": "Risk / Automation",
+    "question": "How can heterogeneous scanner exports become actionable remediation priorities?",
+    "approach": "Python processing of Nessus and OpenVAS/GVM CSV exports, deduplication and asset-criticality context.",
+    "limits": "Repository contains the toolkit; no enterprise effectiveness metrics are claimed.",
+    "nodes": [
+      "Scanner CSV",
+      "Python",
+      "Remediation"
+    ]
+  },
+  {
+    "slug": "Web-Security-Lab-Docker-based-practical-work",
+    "title": "Web Security Lab",
+    "tag": "Application security / Lab",
+    "question": "How do CSRF and session fixation arise and how can they be mitigated?",
+    "approach": "Docker-based PHP/MySQL environment for controlled experiments.",
+    "limits": "Academic lab, not a production application assessment.",
+    "nodes": [
+      "Browser",
+      "PHP",
+      "MySQL"
+    ]
+  },
+  {
+    "slug": "NetPulse-SpeedTest",
+    "title": "NetPulse",
+    "tag": "Network / Engineering",
+    "question": "How can a network performance application incorporate defensive controls?",
+    "approach": "Flask application with CSRF protection, request limiting, security headers and automated tests.",
+    "limits": "See repository for code and test details; no independent assurance claimed.",
+    "nodes": [
+      "Client",
+      "Flask",
+      "Tests"
+    ]
+  },
+  {
+    "slug": "Tumor-brain-segmentation",
+    "title": "MRI Segmentation",
+    "tag": "Applied engineering",
+    "question": "How can classical image processing segment candidate regions?",
+    "approach": "Thresholding and morphological operations in Python.",
+    "limits": "Classical baseline, not a trained diagnostic model.",
+    "nodes": [
+      "Image",
+      "Threshold",
+      "Morphology"
+    ]
+  },
+  {
+    "slug": "Webproject",
+    "title": "Webproject",
+    "tag": "Web engineering",
+    "question": "Additional web engineering work.",
+    "approach": "Explore the source repository for implementation details.",
+    "limits": "No further implementation claims are made here.",
+    "nodes": [
+      "Source",
+      "Web",
+      "Repository"
+    ]
+  }
+]
