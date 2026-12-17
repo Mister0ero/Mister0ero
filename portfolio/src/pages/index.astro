@@ -1,4 +1,67 @@
 ---
-import Layout from '../Layout.astro';import projects from '../projects.json';const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+import Layout from '../Layout.astro';
+import projects from '../projects.json';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
 ---
-<Layout><section class="hero"><div class="hero-copy"><p class="index">MOROCCO — ENGINEERING / 2027</p><h1>Engineering<br><em>digital trust.</em></h1><p class="name">Ahmed BAKHADDOUR</p><p class="lead">Cybersecurity engineering student focused on IT audit, cyber risk and defensive security.</p><p class="availability">Seeking a 2027 final-year internship (PFE)</p><a class="cta" href="#work">Explore selected work <span>↘</span></a></div><figure class="sculpture" id="sculpture"><img src={base+"trust-mark.svg"} alt="" width="600" height="600"><figcaption>01 / TRUST IN SYSTEMS <button id="motion" type="button" aria-pressed="false">Pause motion</button></figcaption></figure></section><section id="work" class="work-wrap"><div class="section-head"><p class="index">01 / SELECTED WORK</p><h2>Security in practice.</h2><p>Selected academic and independent work, 2024–2027.</p><div class="collection-meta"><span>THE PROJECT COLLECTION</span><span>07 / STUDIES</span></div></div><div class="collection">{projects.map((p,i)=><article class="case"><div class="card-number"><span>STUDY / 0{i+1}</span><span>↗</span></div><a class="project-cover" href={base+'work/'+p.slug+'/'} aria-label={'Explore '+p.title} style={'view-transition-name:project-'+i}><img src={base+'covers/'+p.slug+'.svg'} alt={'Project summary for '+p.title} width="960" height="540" loading="lazy" decoding="async"/></a><div class="case-copy"><p class="index">{p.tag}</p><h3>{p.title}</h3><p>{p.question}</p><a class="case-link" href={base+'work/'+p.slug+'/'}>Read case study ↗</a></div></article>)}</div></section><section id="about" class="about"><p class="index">02 / ABOUT</p><h2>Security with an evidence-first mindset.</h2><p>Engineering studies in IT security and digital trust, ENSIASD (2024–2027). My interests include access controls, security monitoring, vulnerability management, incident investigation, network and application security, and OT/ICS security.</p><p>Tools documented in my projects: Python, PHP, SQL, Wazuh, Nessus, OpenVAS/GVM, Docker, Flask, MySQL, Git and Linux.</p><p>Current learning: detection engineering, DFIR, remediation prioritisation, security automation and applied AI.</p></section><section id="contact"><p class="index">03 / CONTACT</p><h2>Open to a PFE opportunity.</h2><p>IT Audit · Technology Risk · Cybersecurity Engineering</p><a class="cta" href="https://github.com/Mister0ero">GitHub / Mister0ero ↗</a></section></Layout><script>import '../motion.js';</script>
+<Layout>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="index">MOROCCO — ENGINEERING / 2027</p>
+      <h1><span class="line"><span>Engineering</span></span><span class="line"><em>digital trust.</em></span></h1>
+      <p class="name">Ahmed BAKHADDOUR</p>
+      <p class="lead">Cybersecurity engineering student focused on IT audit, cyber risk and defensive security.</p>
+      <p class="availability">Seeking a 2027 final-year internship (PFE)</p>
+      <a class="cta" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+    </div>
+    <figure class="sculpture" id="sculpture" aria-hidden="true">
+      <div class="sculpture-stage">
+        <div class="globe-fallback">
+          <div class="globe-body"></div>
+          <div class="globe-grid">
+            {Array.from({length:6},(_,i)=><i class="meridian" style={'--angle:'+(i*30)+'deg'}></i>)}
+            <i class="equator"></i>
+            <i class="latitude latitude-north"></i><i class="latitude latitude-south"></i>
+          </div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+        </div>
+      </div>
+    </figure>
+  </section>
+  <section id="work" class="work-wrap">
+    <div class="section-head">
+      <p class="index">SELECTED WORK</p>
+      <h2>Security in practice.</h2>
+      <p>Selected academic and independent work, 2024–2027.</p>
+    </div>
+    <div class="collection">
+      {projects.map((p,i)=>
+        <article class="case">
+          <div class="card-body">
+            <a class="project-cover" href={base+'work/'+p.slug+'/'} aria-label={'Explore '+p.title} style={'view-transition-name:project-'+i}>
+              <img src={base+'covers/'+p.slug+'.svg'} alt={'Project summary for '+p.title} width="960" height="540" loading={i===0?'eager':'lazy'} decoding="async"/>
+            </a>
+            <div class="case-copy">
+              <p class="index">{p.tag}</p>
+              <h3>{p.title}</h3>
+              <p>{p.question}</p>
+              <a class="case-link" href={base+'work/'+p.slug+'/'}>Read case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      )}
+    </div>
+  </section>
+  <section id="about" class="about">
+    <div class="section-heading"><p class="index">ABOUT</p><h2>Security with an evidence-first mindset.</h2></div>
+    <div class="section-copy">
+      <p>Engineering studies in IT security and digital trust, ENSIASD (2024–2027). My interests include access controls, security monitoring, vulnerability management, incident investigation, network and application security, and OT/ICS security.</p>
+      <p>Tools documented in my projects: Python, PHP, SQL, Wazuh, Nessus, OpenVAS/GVM, Docker, Flask, MySQL, Git and Linux.</p>
+      <p>Current learning: detection engineering, DFIR, remediation prioritisation, security automation and applied AI.</p>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="section-heading"><p class="index">CONTACT</p><h2>Open to a PFE opportunity.</h2></div>
+    <div class="section-copy"><p>IT Audit · Technology Risk · Cybersecurity Engineering</p><a class="cta" href="https://github.com/Mister0ero">GitHub / Mister0ero <span aria-hidden="true">↗</span></a></div>
+  </section>
+</Layout>
