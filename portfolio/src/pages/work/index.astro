@@ -1,0 +1,43 @@
+---
+import Layout from '../../Layout.astro';
+import ProjectCard from '../../ProjectCard.astro';
+import projects from '../../projects.json';
+const groups=['All','Audit & risk','Defensive security','Application & network','Engineering'];
+---
+<Layout title="Selected Work — Ahmed BAKHADDOUR" description="Explore seven documented cybersecurity, audit and engineering projects, with source links and clear evidence limitations.">
+  <section class="catalog-intro">
+    <p class="index">PROJECT INDEX</p>
+    <h1>Work<span>.</span></h1>
+    <p class="lead">Selected academic and independent projects in audit, technology risk, defensive security and applied engineering. Each study includes the source material and its current limitations.</p>
+  </section>
+  <section class="catalog-section" aria-label="All projects">
+    <div class="filter-bar" hidden>
+      <div class="filters" role="group" aria-label="Filter by project area">
+        {groups.map(g=><button type="button" data-filter={g} aria-pressed={g==='All'?'true':'false'}>{g}</button>)}
+      </div>
+      <p class="result-count" role="status">7 projects</p>
+    </div>
+    <div class="collection catalog">
+      {projects.map((p,i)=><ProjectCard p={p} i={i}/>)}
+    </div>
+  </section>
+</Layout>
+<script>
+  const filterBar=document.querySelector('.filter-bar');
+  const buttons=[...document.querySelectorAll('[data-filter]')];
+  const cards=[...document.querySelectorAll('.catalog .case')];
+  const count=document.querySelector('.result-count');
+  if(filterBar)filterBar.hidden=false;
+  buttons.forEach(button=>button.addEventListener('click',()=>{
+    const group=button.getAttribute('data-filter');
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    let visible=0;
+    cards.forEach(card=>{
+      const show=group==='All'||card.getAttribute('data-group')===group;
+      card.toggleAttribute('hidden',!show);
+      if(show)visible++;
+    });
+    if(count)count.textContent=visible+' '+(visible===1?'project':'projects');
+    document.dispatchEvent(new Event('portfolio:filter'));
+  }));
+</script>

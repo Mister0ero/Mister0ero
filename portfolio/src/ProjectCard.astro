@@ -1,0 +1,18 @@
+---
+const {p,i,compact=false}=Astro.props;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+const url=base+'work/'+p.slug+'/';
+---
+<article class:list={["case",compact&&"archive-card"]} data-group={p.group}>
+  <div class="card-body">
+    <a class="project-cover" href={url} aria-label={'Explore '+p.title} style={'view-transition-name:project-'+i}>
+      <img src={base+'editorial/'+p.slug+'.webp'} alt={p.coverCaption} width="1200" height="760" loading={i===0&&!compact?'eager':'lazy'} decoding="async"/>
+    </a>
+    <div class="case-copy">
+      <div class="project-meta"><span>{p.group}</span><span class="status-mark">{p.status}</span></div>
+      <h3><a href={url}>{p.title}</a></h3>
+      <p class="project-summary">{p.summary}</p>
+      <a class="case-link" href={url} aria-label={'Read case study: '+p.title}>Read case study <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</article>

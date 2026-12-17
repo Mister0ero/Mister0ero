@@ -90,14 +90,14 @@ function startMotion() {
         scrollTrigger:{trigger:card,start:'top 100%',end:'top 50%',scrub:.65,invalidateOnRefresh:true}
       });
     }
-    for (const section of document.querySelectorAll('.section-head,.section-heading,.section-copy,.study-detail,.diagram')) {
+    for (const section of document.querySelectorAll('.section-head,.section-heading,.section-copy,.study-detail,.diagram,.archive-heading,.archive-card,.profile-band,.profile-details,.tool-section,.profile-contact')) {
       gsap.fromTo(section,{y:38,opacity:.62},{y:0,opacity:1,ease:'power3.out',duration:.85,clearProps:'transform,opacity',scrollTrigger:{trigger:section,start:'top 90%',once:true}});
     }
-    const intro = document.querySelector('.study-intro');
+    const intro = document.querySelector('.study-intro,.catalog-intro,.profile-intro');
     if (intro) {
       gsap.fromTo(intro.children,{y:26,opacity:.5},{y:0,opacity:1,duration:.85,stagger:.08,ease:'power3.out',clearProps:'transform,opacity'});
       const cover = document.querySelector('.study-cover');
-      gsap.to(cover,{'--study-image-y':'5px',ease:'none',scrollTrigger:{trigger:cover,start:'top bottom',end:'bottom top',scrub:.7}});
+      if (cover) gsap.to(cover,{'--study-image-y':'5px',ease:'none',scrollTrigger:{trigger:cover,start:'top bottom',end:'bottom top',scrub:.7}});
     }
   });
   ScrollTrigger.refresh();
@@ -149,3 +149,7 @@ document.addEventListener('click', event => {
     onComplete:()=>{target.tabIndex=-1;target.focus({preventScroll:true});}});
 });
 synchronize();
+
+document.addEventListener('portfolio:filter', () => {
+  if (enabled) requestAnimationFrame(() => ScrollTrigger.refresh());
+});

@@ -10,7 +10,35 @@
       "Scope",
       "Risk & controls",
       "Evidence"
-    ]
+    ],
+    "group": "Audit & risk",
+    "status": "Engagement planning",
+    "type": "Academic audit simulation",
+    "stack": [
+      "Odoo (planned)",
+      "PostgreSQL (planned)",
+      "ITGC / ITAC"
+    ],
+    "summary": "A structured audit engagement for a fictional distribution company, from scope definition to an evidence plan.",
+    "coverCaption": "Editorial excerpt from the draft engagement letter and scope plan. The company is fictional and no controls have been tested.",
+    "evidence": [
+      {
+        "label": "Engagement letter",
+        "path": "docs/01-engagement/engagement-letter.md",
+        "description": "Draft mandate, criteria, scope and exclusions."
+      },
+      {
+        "label": "Scope and evidence plan",
+        "path": "docs/01-engagement/scope-and-evidence.md",
+        "description": "Planned procedures and traceable evidence requirements."
+      },
+      {
+        "label": "Company profile",
+        "path": "docs/01-engagement/company-profile.md",
+        "description": "Fictional organisation and business context."
+      }
+    ],
+    "nextStep": "Build the isolated ERP lab, seed synthetic transactions, and execute documented control tests before making any conclusions."
   },
   {
     "slug": "pfa-soc-cyberrange",
@@ -23,7 +51,36 @@
       "Telemetry",
       "Wazuh",
       "Investigation"
-    ]
+    ],
+    "group": "Defensive security",
+    "status": "Integration validation pending",
+    "type": "PFA / controlled academic lab",
+    "stack": [
+      "Wazuh",
+      "Docker",
+      "VMware",
+      "Linux"
+    ],
+    "summary": "A controlled security-operations lab documenting the path from application logs to analyst investigation.",
+    "coverCaption": "Original diagram derived from the documented Wazuh architecture. It represents the intended topology, not a verified live dashboard.",
+    "evidence": [
+      {
+        "label": "Architecture",
+        "path": "docs/architecture.md",
+        "description": "Recovered lab topology and intended telemetry path."
+      },
+      {
+        "label": "Project status",
+        "path": "docs/project-status.md",
+        "description": "Reported milestones, work in progress and planned validations."
+      },
+      {
+        "label": "Investigation playbook",
+        "path": "docs/investigation-playbook.md",
+        "description": "Documented triage and investigation methodology."
+      }
+    ],
+    "nextStep": "Re-validate logs, verify end-to-end Wazuh ingestion, then document reproducible detection and investigation results."
   },
   {
     "slug": "Vulnerability-Audit-Remediation-Toolkit",
@@ -36,7 +93,36 @@
       "Scanner CSV",
       "Python",
       "Remediation"
-    ]
+    ],
+    "group": "Audit & risk",
+    "status": "Toolkit & synthetic demo",
+    "type": "Independent engineering project",
+    "stack": [
+      "Python",
+      "Nessus CSV",
+      "OpenVAS / GVM",
+      "CVSS"
+    ],
+    "summary": "A transparent Python workflow that consolidates scanner exports and turns synthetic findings into a remediation backlog.",
+    "coverCaption": "Actual sample output from the repository, editorially formatted. Three synthetic findings; priority is a project-specific heuristic.",
+    "evidence": [
+      {
+        "label": "Consolidated sample findings",
+        "path": "reports/consolidated_findings.csv",
+        "description": "Synthetic, cross-scanner demonstration output."
+      },
+      {
+        "label": "Remediation plan",
+        "path": "reports/remediation_plan.csv",
+        "description": "Priorities, timelines and proposed actions for the sample."
+      },
+      {
+        "label": "Prioritisation tests",
+        "path": "tests/test_prioritization.py",
+        "description": "Unit tests covering the project's triage logic."
+      }
+    ],
+    "nextStep": "Validate scanner exports from a controlled lab, record manual verification and test remediation with safe rescans."
   },
   {
     "slug": "Web-Security-Lab-Docker-based-practical-work",
@@ -49,7 +135,36 @@
       "Browser",
       "PHP",
       "MySQL"
-    ]
+    ],
+    "group": "Application & network",
+    "status": "Educational lab",
+    "type": "Practical work",
+    "stack": [
+      "PHP",
+      "MySQL",
+      "Docker Compose",
+      "Application security"
+    ],
+    "summary": "A local lab comparing vulnerable and secured implementations to understand common web security flaws.",
+    "coverCaption": "Conceptual comparison based on actual repository file names. It is not a production assessment or an exploit demonstration.",
+    "evidence": [
+      {
+        "label": "Lab documentation",
+        "path": "README.md",
+        "description": "Requirements and authorised scope."
+      },
+      {
+        "label": "Environment definition",
+        "path": "docker-compose.yml",
+        "description": "Container orchestration for the controlled lab."
+      },
+      {
+        "label": "Secured CSRF example",
+        "path": "www/csrf/vulnerable_site_secure.php",
+        "description": "One of the mitigated application implementations."
+      }
+    ],
+    "nextStep": "Capture sanitised before/after evidence from authorized local tests, with the mitigation and validation clearly documented."
   },
   {
     "slug": "NetPulse-SpeedTest",
@@ -62,7 +177,36 @@
       "Client",
       "Flask",
       "Tests"
-    ]
+    ],
+    "group": "Application & network",
+    "status": "Application source & tests",
+    "type": "Independent engineering project",
+    "stack": [
+      "Flask",
+      "Python",
+      "HTML / CSS",
+      "Unit tests"
+    ],
+    "summary": "A network diagnostic web app with defensive controls, careful error handling and automated tests.",
+    "coverCaption": "Rendered directly from the repository HTML and CSS in its initial state. No network test was run and no measurements are simulated.",
+    "evidence": [
+      {
+        "label": "Flask application",
+        "path": "app.py",
+        "description": "Server-side application and defensive controls."
+      },
+      {
+        "label": "Application tests",
+        "path": "tests/test_app.py",
+        "description": "Automated tests using mocked network measurements."
+      },
+      {
+        "label": "Interface source",
+        "path": "templates/home.html",
+        "description": "The template used to render the cover preview."
+      }
+    ],
+    "nextStep": "Exercise the test suite in a controlled environment and document deployment and rate-limiting constraints."
   },
   {
     "slug": "Tumor-brain-segmentation",
@@ -75,7 +219,36 @@
       "Image",
       "Threshold",
       "Morphology"
-    ]
+    ],
+    "group": "Engineering",
+    "status": "Classical baseline",
+    "type": "Applied image processing experiment",
+    "stack": [
+      "Python",
+      "NumPy",
+      "scikit-image",
+      "Thresholding"
+    ],
+    "summary": "An image-processing baseline exploring how thresholding and morphology create candidate regions.",
+    "coverCaption": "Actual repository segmentation function run on a generated synthetic array, not an MRI patient image. No medical interpretation or accuracy claim.",
+    "evidence": [
+      {
+        "label": "Segmentation implementation",
+        "path": "src/brain_tumor_segmentation/segmentation.py",
+        "description": "Otsu thresholding, morphology and connected components."
+      },
+      {
+        "label": "Baseline documentation",
+        "path": "README.md",
+        "description": "Method, setup and explicit limitations."
+      },
+      {
+        "label": "Segmentation tests",
+        "path": "tests/test_segmentation.py",
+        "description": "Basic tests for the classical algorithm."
+      }
+    ],
+    "nextStep": "Evaluate against appropriately licensed, verified ground-truth masks before calculating any segmentation metrics."
   },
   {
     "slug": "Webproject",
@@ -88,6 +261,20 @@
       "Source",
       "Web",
       "Repository"
-    ]
+    ],
+    "group": "Engineering",
+    "status": "Archive only",
+    "type": "Repository archive",
+    "stack": [],
+    "summary": "An archived web-engineering repository; included for completeness rather than as a primary case study.",
+    "coverCaption": "The repository contains a file named speed-test-python.zip. The cover reflects the file listing only; the implementation was not verified.",
+    "evidence": [
+      {
+        "label": "Source archive",
+        "path": "speed-test-python.zip",
+        "description": "File listed in the repository; contents not assessed."
+      }
+    ],
+    "nextStep": "Document the archive contents and verify the implementation before presenting further technical details."
   }
 ]

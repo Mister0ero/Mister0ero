@@ -5,26 +5,34 @@ const {projectIndex:i}=Astro.props;
 const p=projects[i];
 const next=projects[(i+1)%projects.length];
 const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+const repo='https://github.com/Mister0ero/'+p.slug;
 ---
-<Layout title={p.title+' — Digital Trust'}>
+<Layout title={p.title+' — Ahmed BAKHADDOUR'} description={p.summary}>
   <article class="case-page">
     <div class="study-intro">
-      <a class="back-link" href={base+'#work'}>← Selected work</a>
-      <p class="index">{p.tag}</p>
-      <h1>{p.title}</h1>
-      <p class="lead">{p.question}</p>
+      <a class="back-link" href={base+'work/'}>← All projects</a>
+      <p class="index">{p.group}</p>
+      <h1>{p.title}<span>.</span></h1>
+      <p class="study-summary">{p.summary}</p>
+      <div class="study-info">
+        <div><span>Project type</span><strong>{p.type}</strong></div>
+        <div><span>Current status</span><strong>{p.status}</strong></div>
+        {p.stack.length>0&&<div><span>Tools &amp; methods</span><strong>{p.stack.join(' · ')}</strong></div>}
+        <a class="text-link" href={repo}>Source repository <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-    <figure class="project-cover study-cover" style={'view-transition-name:project-'+i}>
-      <img src={base+'covers/'+p.slug+'.svg'} alt={'Project summary for '+p.title} width="960" height="540"/>
-      <figcaption>Project summary based on repository documentation.</figcaption>
+    <figure class="project-cover study-cover">
+      <div class="study-visual" style={'view-transition-name:project-'+i}><img src={base+'editorial/'+p.slug+'.webp'} alt={p.coverCaption} width="1200" height="760" loading="eager" decoding="async"/></div>
+      <figcaption>{p.coverCaption}</figcaption>
     </figure>
-    <div class="diagram">
-      <span class="diagram-index">PROJECT WORKFLOW</span>
-      <div class="nodes">{p.nodes.map((n)=><span>{n}</span>)}</div>
+    <div class="study-content">
+      <section class="study-detail"><div><p class="index">THE QUESTION</p><h2>Context &amp; approach</h2></div><div><h3>{p.question}</h3><p>{p.approach}</p></div></section>
+      <section class="study-detail workflow-detail"><div><p class="index">METHODOLOGY</p><h2>Project workflow</h2></div><div class="diagram"><div class="nodes">{p.nodes.map((n)=><span>{n}</span>)}</div></div></section>
+      <section class="study-detail evidence-detail"><div><p class="index">SOURCE MATERIAL</p><h2>Evidence &amp; limitations</h2></div><div><p>{p.limits}</p><div class="evidence-list">{p.evidence.map(e=><a href={repo+'/blob/main/'+e.path}><div><strong>{e.label}</strong><span>{e.description}</span></div><span aria-hidden="true">↗</span></a>)}</div><div class="next-step"><h3>Next step</h3><p>{p.nextStep}</p></div><a class="cta" href={repo}>Inspect source repository <span aria-hidden="true">↗</span></a></div></section>
     </div>
-    <section class="study-detail"><h2>Context & approach</h2><p>{p.approach}</p></section>
-    <section class="study-detail"><h2>Evidence & limitations</h2><p>{p.limits}</p></section>
-    <a class="cta" href={'https://github.com/Mister0ero/'+p.slug}>Inspect source repository ↗</a>
-    <nav aria-label="Case studies"><a href={base+'#work'}>All projects</a><a href={base+'work/'+next.slug+'/'}>Next: {next.title} →</a></nav>
+    <nav class="next-project" aria-label="Case studies">
+      <a class="text-link" href={base+'work/'}>← All projects</a>
+      <a class="next-project-link" href={base+'work/'+next.slug+'/'}><span>Next case study</span><strong>{next.title} <span aria-hidden="true">↗</span></strong></a>
+    </nav>
   </article>
 </Layout>

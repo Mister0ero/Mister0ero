@@ -1,0 +1,34 @@
+---
+import Layout from '../../Layout.astro';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+---
+<Layout title="About — Ahmed BAKHADDOUR" description="Cybersecurity engineering studies, skills, and internship focus for Ahmed BAKHADDOUR.">
+  <article class="profile-page">
+    <div class="profile-intro">
+      <div><p class="index">ABOUT ME</p><h1>Ahmed<br/><em>Bakhaddour.</em></h1></div>
+      <div class="profile-lead"><p class="lead">Cybersecurity engineering student focused on understanding systems and documenting how they can be made more trustworthy.</p><p>ENSIASD · Morocco<br/>Engineering studies, 2024–2027</p><a href="https://github.com/Mister0ero" class="text-link">GitHub / Mister0ero <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <section class="profile-band">
+      <p class="index">MY APPROACH</p>
+      <h2>Understand the system.<br/>Identify the risk.<br/><em>Verify the evidence.</em></h2>
+      <p>I build and document practical security projects focused on access controls, security monitoring, vulnerability management, incident investigation, network and application security, and OT/ICS security.</p>
+    </section>
+    <section class="profile-details" aria-label="Technical focus and skills">
+      <div><p class="index">TECHNICAL FOCUS</p><h2>What I am developing.</h2></div>
+      <div class="profile-skill-grid">
+        <div><h3>Audit &amp; technology risk</h3><p>ITGC, ITAC, access control, audit evidence and remediation planning.</p></div>
+        <div><h3>Defensive security</h3><p>Security monitoring, detection engineering, SIEM, SOC investigation and DFIR.</p></div>
+        <div><h3>Application &amp; network security</h3><p>Web security labs, network diagnostic applications, controlled security testing and defensive controls.</p></div>
+        <div><h3>Current learning</h3><p>OT/ICS security, security automation, applied AI, detection engineering and remediation prioritisation.</p></div>
+      </div>
+    </section>
+    <section class="tool-section"><div><p class="index">DOCUMENTED TOOLS</p><h2>Tools &amp; technologies.</h2><p>Tools and languages represented in my public project repositories.</p></div><dl class="tool-list">
+      <div><dt>Programming</dt><dd>Python, PHP, SQL</dd></div>
+      <div><dt>Detection &amp; monitoring</dt><dd>Wazuh</dd></div>
+      <div><dt>Vulnerability assessment</dt><dd>Nessus, OpenVAS / GVM</dd></div>
+      <div><dt>Development &amp; labs</dt><dd>Docker, Flask, MySQL, Linux</dd></div>
+      <div><dt>Version control</dt><dd>Git, GitHub</dd></div>
+    </dl></section>
+    <section class="profile-contact"><div><p class="index">FINAL-YEAR INTERNSHIP / 2027</p><h2>Open to a PFE opportunity.</h2><p>IT Audit · Technology Risk · Cybersecurity Engineering</p></div><div><a class="cta" href={base+'work/'}>Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/Mister0ero">GitHub profile <span aria-hidden="true">↗</span></a></div></section>
+  </article>
+</Layout>

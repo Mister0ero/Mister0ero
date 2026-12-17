@@ -1,14 +1,16 @@
 ---
 import './styles.css';
-const {title='Ahmed BAKHADDOUR — Digital Trust'}=Astro.props;
+const {title='Ahmed BAKHADDOUR — Cybersecurity Engineering',description='Cybersecurity engineering student in Morocco. Selected projects in IT audit, technology risk and defensive security. Seeking a final-year internship in 2027.'}=Astro.props;
 const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+const pathname=Astro.url.pathname;
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <meta name="description" content="Cybersecurity engineering portfolio — IT audit, cyber risk and defensive security."/>
+  <meta name="description" content={description}/>
+  <meta name="theme-color" content="#f3f2ed"/>
   <title>{title}</title>
   <script is:inline>
     try {
@@ -19,15 +21,20 @@ const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href={base}>MISTER0ERO<span> / DIGITAL TRUST</span></a>
+    <a class="wordmark" href={base} aria-label="Ahmed BAKHADDOUR — Home"><span class="monogram">AB<span>.</span></span><span class="brand-name">Ahmed<br/>Bakhaddour</span></a>
     <nav aria-label="Main">
-      <a href={base+'#work'}>Work</a><a href={base+'#about'}>About</a><a href={base+'#contact'}>Contact</a>
+      <a href={base+'work/'} aria-current={pathname.startsWith(base+'work/')?'page':undefined}>Work</a>
+      <a href={base+'about/'} aria-current={pathname===base+'about/'?'page':undefined}>About</a>
+      <a href={base+'#contact'}>Contact</a>
     </nav>
     <button id="motion" type="button" aria-pressed="false" hidden>Pause motion</button>
   </header>
   <div class="scroll-progress" aria-hidden="true"></div>
   <main id="main"><slot/></main>
-  <footer>Ahmed BAKHADDOUR · Morocco <span>Engineering portfolio · PFE 2027</span></footer>
+  <footer class="site-footer">
+    <a class="footer-name" href={base}>Ahmed BAKHADDOUR <span>· Cybersecurity engineering</span></a>
+    <div><span>Morocco · PFE 2027</span><a href="https://github.com/Mister0ero">GitHub ↗</a></div>
+  </footer>
   <script>import './motion.js';</script>
 </body>
 </html>
